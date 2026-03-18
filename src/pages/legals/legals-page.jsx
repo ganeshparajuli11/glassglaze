@@ -1,11 +1,23 @@
+import { Section } from '@/shared/components/ui/section'
+import { Container } from '@/shared/components/ui/container'
+import { Heading } from '@/shared/components/ui/heading'
+
 export function LegalsPage() {
   return (
-    <section className="space-y-4">
-      <p className="text-sm uppercase tracking-[0.2em] text-muted-foreground">Legals</p>
-      <h1 className="text-4xl font-semibold tracking-tight sm:text-6xl">Legal Information</h1>
-      <p className="text-muted-foreground">
-        Placeholder for legal body copy and policy sections.
-      </p>
-    </section>
+    <Section background="white" className="pt-28 sm:pt-32">
+      <Container>
+        <Heading
+          label="Legals"
+          title="Legal Information"
+          subtitle="Privacy policy, terms of service, and compliance information."
+          level="h1"
+          maxWidth="max-w-3xl"
+        />
+        <p className="mt-8 type-body text-foreground/[var(--opacity-muted)]">
+          This page is reserved for legal content including your privacy policy, terms and conditions,
+          and any compliance statements required for your business.
+        </p>
+      </Container>
+    </Section>
   )
 }
